@@ -1,7 +1,6 @@
-﻿
-import { connect } from 'cloudflare:sockets';
+﻿import { connect } from 'cloudflare:sockets';
 
-let userID = '';
+let userID = '6f9fb806-9dc2-41a8-9084-cb4c50037853';
 let proxyIP = '';
 let DNS64Server = '';
 //let sub = '';
@@ -43,7 +42,7 @@ let 更新时间 = 3;
 let userIDLow;
 let userIDTime = "";
 let proxyIPPool = [];
-let path = '/?ed=2560';
+let path = '/zafar';
 let 动态UUID = userID;
 let link = [];
 let banHosts = [atob('c3BlZWQuY2xvdWRmbGFyZS5jb20=')];
@@ -7175,4 +7174,5 @@ function config_Html(token = "test", proxyhost = "") {
 </html>`;
 
     return html;
+
 }
